@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotras | Pijamas Infinite - Nuestra Historia y Valores</title>
+
+    <link rel="stylesheet" href="modelo.css">
+    <style>
+        /* Main Content */
+        main {
+            max-width: 75rem;
+            margin: 4rem auto 6rem auto;
+            padding: 0 1rem;
+        }
+
+
+
+        /* Caja de fondo */
+        .fondo1 {
+            background-color: #FDE1E7;
+            border: 0.125rem solid var(--primary-color);
+            width: 75rem;
+            /* Ajustable */
+            max-width: 100%;
+            height: auto;
+            border-radius: 0.625rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 3.125rem;
+            margin: 1.25rem auto;
+        }
+
+
+
+        /* 🔹 Diseño Responsive para móviles */
+        @media (max-width: 768px) {
+
+
+            /* Márgenes y tamaño del texto en mobile */
+            .textotam {
+                font-size: 1.1rem;
+                /* Reducir en móvil */
+                margin-left: 1.5rem;
+                margin-right: 1.5rem;
+                text-align: justify;
+                line-height: 1.5;
+            }
+
+            .fondo1 {
+                width: 90%;
+                /* Ajuste para pantallas más pequeñas */
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="headerpc">
+            <div class="logo-container">
+                <img src="img/Logo.png" alt="Logo" class="logo">
+
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="talles.html">TALLES</a></li>
+                <li><a href="sobrenosotras.html">SOBRE NOSOTROS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+
+
+        <div class="header-container header-mobile"> <!-- CELULAR  -->
+            <!-- Botón del menú hamburguesa -->
+            <img src="img/Logo.png" alt="Logo" class="logo">
+            <button class="menu-toggle" aria-label="Open menu">
+                <span class="menu-icon"><img src="img/menu.png" alt="hamburguesa"></span>
+            </button>
+        </div>
+
+        <!-- Estructura del Modal, justo después del div del header -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div class="list-container">
+                    <ul>
+                        <li class="alineo">
+                            <img src="img/home.png" alt="imghome">
+                            <a href="index.html"><b>Inicio</b></a>
+                        </li>
+                        <div class="adorno"></div>
+                        <li>
+                            <img src="img/sobre.nosotros.png" alt="img2">
+                            <a>Sobre Nosotros</a>
+                        </li>
+                        <div class="adorno"></div>
+                        <li>
+                            <img src="img/talles.png" alt="img3">
+                            <a href="talles.html"><b>Talles</b></a>
+                        </li>
+                        <div class="adorno"></div>
+                        <li>
+                            <img src="img/contacto2.png" alt="imgcontacto">
+                            <a href="contacto.html"><b>Contacto</b></a>
+                        </li>
+                        <div class="adorno"></div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <div class="linea izquierda espacio">
+            <h1 style="text-align: left; margin: 2rem 0; color: #333;" class=".mali-bold ">¿Quienes Somos?</h1>
+        </div>
+        <div class="textotam espacio2 poppins-regular">
+            <p style="color: #333;">
+                Soy una mujer emprendedora que, al cerrar una etapa como docente de toda la vida,
+                anhelaba plasmar en algún proyecto personal mi esencia como mujer. Siempre he creído
+                que la moda no solo es lo que vestimos, sino una forma de expresión que habla de quiénes somos.
+                Este proyecto refleja mi estilo romántico, suave y delicado, además de mi manera de relacionarme
+                con los demás. Cada pieza de nuestra colección tiene algo de mí: mi carisma, mi amor por los
+                pequeños detalles, y la pasión por ofrecer a las mujeres una opción para sentirse cómodas y bellas,
+                sin importar las circunstancias.
+            </p>
+        </div>
+
+        <div class="linea derecha espacio">
+
+            <h1 style="margin: 2rem 0; color: #333;" class=".mali-bold ">¿Cómo surge?</h1>
+
+
+        </div>
+        <div class="textotam espacio4 poppins-regular">
+            <p style="color: #333;">
+                El nacimiento de este proyecto surgió de la necesidad de contagiar a todas las mujeres del
+                disfrute de sentirse lindas, cómodas y calentitas en casa. Hoy en día, las mujeres nos enfrentamos
+                a tantas responsabilidades y presiones, que muchas veces olvidamos lo importante que es tomarnos un
+                tiempo para nosotras. Este proyecto está pensado para recordarles que está bien tomarse un respiro,
+                disfrutar de un momento de relajación y sentirse cómodas y seguras al hacerlo. No es solo un pijama,
+                es una invitación a cuidarnos, consentirnos y querernos más cada día.
+            </p>
+        </div>
+
+
+        <div class="fondo fondo1 mali-regular textotam ">
+            <p style="color: #333; text-align: center;">
+                Marina Infinite siempre estará a disposición de toda mujer que quiera tener un momento para ella.
+                Sean todas bienvenidas a este hermoso proyecto.
+            </p>
+        </div>
+    </main>
+    <script src="menu.js"></script>
+    <script src="script.js"></script>
+
+    <footer class="PC">
+        <div class="footer-container">
+            <!-- Logo a la izquierda -->
+            <div class="footer-logo">
+                <img src="img/Logo.png" alt="Logo PijamasInfinite">
+            </div>
+
+            <!-- Línea vertical -->
+            <div class="footer-divider"></div>
+
+            <!-- Información: correo y ubicación (al lado derecho de la línea) -->
+            <div class="footer-info">
+                <div class="tamicono poppins-regular">
+                    <img src="img/email.png" alt="">
+                    <p><a href="mailto:marinainfinitepijamas@gmail.com"
+                            style="color: #333;">marinainfinitepijamas@gmail.com</a></p>
+                </div>
+
+                <div class="tamicono poppins-regular">
+                    <img src="img/ubicacion.png" alt="">
+                    <p>Visitanos en Chascomús, provincia Bs. As.</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <div class="copyright mali-regular">
+            <p>&copy; 2025 PijamasInfinite. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+    <footer class="mobile">
+        <div class="footer-container ">
+            <!-- Logo a la izquierda -->
+            <div class="footer-logo">
+                <img src="img/Logo.png" alt="Logo PijamasInfinite">
+            </div>
+
+            <!-- Línea vertical -->
+            <div class="footer-divider"></div>
+
+
+
+
+            <!-- Información: correo y ubicación (al lado derecho de la línea) -->
+            <div class="footer-info">
+                <div class="tamicono poppins-regular">
+                    <img src="img/email.png" alt="">
+                    <p><a href="mailto:marina.infinite.pijamas24@gmail.com"
+                        style="color: #333;">marina.infinite.pijamas24@gmail.com</a>
+                    </p>
+                </div>
+
+                <div class="tamicono poppins-regular ">
+                    <img src="img/ubicacion.png" alt="">
+                    <p>Visítanos en Chascomús, PBA.</p>
+                </div>
+
+
+
+            </div>
+
+
+        </div>
+
+        <div class="copyright mali-regular">
+            <p>&copy; 2025 PijamasInfinite. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

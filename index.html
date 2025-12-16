@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Descubre nuestra colección de pijamas de mujer cómodos y lindos. Encuentra conjuntos de pijamas de modal, ideales para invierno, media estacion y verano.">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pijamas de Mujer Cómodos y Lindos | Conjuntos de Pijamas | Pijamas Infinite</title>
+
+    <link rel="stylesheet" href="modelo.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <style>
+        /* Cover Section */
+        .cover {
+            height: 80vh;
+            background: linear-gradient(rgba(24, 24, 24, 0.5), rgba(0, 0, 0, 0.5)),
+                url('img/Portada.png') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .cover-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .cover-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 1rem;
+        }
+
+        .featured-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image1 {
+            height: 200px;
+            background: url('img/pijamas.png') center/cover;
+        }
+
+        .product-image2 {
+            height: 200px;
+            background: url('img/Intermedia.png') center/cover;
+        }
+
+        .product-image3 {
+            height: 200px;
+            background: url('img/pijamacorto.png') center/cover;
+        }
+
+        .product-image4 {
+            height: 200px;
+            background: url('img/CAMISOLIN\ 1.png') center/cover;
+        }
+
+        .product-info {
+            padding: 1rem;
+        }
+
+        .product-info h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info p {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="headerpc">
+            <div class="logo-container">
+                <img src="img/Logo.png" alt="Logo" class="logo">
+
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="talles.html">TALLES</a></li>
+                <li><a href="sobrenosotras.html">SOBRE NOSOTROS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+
+
+        <div class="header-container header-mobile"> <!-- CELULAR  -->
+            <!-- Botón del menú hamburguesa -->
+            <img src="img/Logo.png" alt="Logo" class="logo">
+            <button class="menu-toggle" aria-label="Open menu">
+                <span class="menu-icon"><img src="img/menu.png" alt="hamburguesa"></span>
+            </button>
+        </div>
+
+        <!-- Estructura del Modal, justo después del div del header -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div class="list-container">
+                    <ul>
+                        <li class="alineo">
+                            <img src="img/home.png" alt="imghome">
+                            <a>Inicio</a>
+                        </li>
+                        <div class="adorno"></div>
+                        <li>
+                            <img src="img/sobre.nosotros.png" alt="img2">
+                            <a href="sobrenosotras.html"><b>Sobre Nosotros</b></a>
+                        </li>
+                        <div class="adorno"></div>
+                        <li>
+                            <img src="img/talles.png" alt="img3">
+                            <a href="talles.html"><b>Talles</b></a>
+                        </li>
+                        <div class="adorno"></div>
+                        <li>
+                            <img src="img/contacto2.png" alt="imgcontacto">
+                            <a href="contacto.html"><b>Contacto</b></a>
+                        </li>
+                        <div class="adorno"></div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <section class="cover" id="home">
+        <div class="cover-content .mali-bold ">
+            <h1 class="mali-bold-italic verenmovil">
+                <span class="word1">Para</span>
+                <span class="word1">estar</span>
+                <span class="word1">linda</span>
+                <span class="word1">y</span>
+                <span class="word1">comoda</span>
+                <span class="word1">en</span>
+                <span class="word1">casa</span>
+            </h1>
+        </div>
+    </section>
+
+    <main>
+        <div class="linea izquierda">
+            <h2 style="text-align: left; margin: 2rem 0; color: #333;" class="mali-bold">Precios y Estilos</h2>
+        </div>
+
+
+        <div class="featured-products">
+            <div class="product-card">
+                <div class="product-image1"></div>
+                <div class="product-info poppins-regular">
+                    <h3>Pijama de Invierno</h3>
+                    <p>Pijamas de modal premium con spandex, perfectas para mantenerte cálida y cómoda durante el invierno.</p>
+                    <p class="price">$55.000</p>
+                    <a href="invierno.html">
+                        <button>
+                            <b>¡Toca para ver colección!</b>
+                        </button>
+                    </a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image2"></div>
+                <div class="product-info poppins-regular">
+                    <h3>Pijama Intermedio</h3>
+                    <p>Si te gusta el estilo largo abajo y corto arriba, estos pijamas son ideales para un look moderno y cómodo.</p>
+                    <p class="price">$52.000</p>
+                    <a href="intermedio.html">
+                        <button>
+                            <b>¡Toca para ver colección!</b>
+                        </button>
+                    </a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image3"></div>
+                <div class="product-info poppins-regular">
+                    <h3>Pijama de Verano</h3>
+                    <p>Modelos frescos, ligeros y cómodos, perfectos para disfrutar del calor sin perder el estilo ni la elegancia.</p>
+                    <p class="price">$45.000</p>
+                    <a href="verano.html">
+                        <button>
+                            <b>¡Toca para ver colección!</b>
+                        </button>
+                    </a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image4"></div>
+                <div class="product-info poppins-regular">
+                    <h3>Camisolines</h3>
+                    <p>Prendas delicadas que brindan sensación de libertad, ideal para descansar con comodidad y estilo.</p>
+                    <p class="price">$42.000</p>
+                    <a href="modeloscCamisolin.html">
+                        <button>
+                            <b>¡Toca para ver colección!</b>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        
+
+        <div class="carousel-indicators">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+        </div>
+    </main>
+    <script>
+        $(document).ready(function () {
+            if (window.innerWidth <= 768) {
+                if (!$('.featured-products').hasClass('slick-initialized')) {
+                    $('.featured-products').slick({
+                        dots: false, // Desactivamos los dots de Slick para usar los personalizados
+                        infinite: false,
+                        speed: 100,
+                        slidesToShow: 1,
+                        slidesToScroll: 1,
+                        arrows: false
+                    });
+
+                    // Evento de cambio de slide
+                    $('.featured-products').on('afterChange', function (event, slick, currentSlide) {
+                        updateDots(currentSlide);
+                    });
+
+                    // Click en dots personalizados
+                    $('.dot').on('click', function () {
+                        let index = $(this).data('index');
+                        $('.featured-products').slick('slickGoTo', index);
+                    });
+                }
+            }
+
+            // Función para actualizar los dots
+            function updateDots(index) {
+                $('.dot').removeClass('active');
+                $('.dot[data-index="' + index + '"]').addClass('active');
+            }
+        });
+    </script>
+
+
+
+
+    <script src="menu.js"></script>
+    <script src="script.js"></script>
+
+    <footer class="PC">
+        <div class="footer-container">
+            <!-- Logo a la izquierda -->
+            <div class="footer-logo">
+                <img src="img/Logo.png" alt="Logo PijamasInfinite">
+            </div>
+
+            <!-- Línea vertical -->
+            <div class="footer-divider"></div>
+
+            <!-- Información: correo y ubicación (al lado derecho de la línea) -->
+            <div class="footer-info">
+                <div class="tamicono poppins-regular">
+                    <img src="img/email.png" alt="">
+                    <p><a href="mailto:marina.infinite.pijamas24@gmail.com"
+                        style="color: #333;">marina.infinite.pijamas24@gmail.com</a>
+                    </p>
+                </div>
+
+                <div class="tamicono poppins-regular">
+                    <img src="img/ubicacion.png" alt="">
+                    <p>Visitanos en Chascomús, provincia Bs. As.</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <div class="copyright mali-regular">
+            <p>&copy; 2025 PijamasInfinite. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+    <footer class="mobile">
+        <div class="footer-container">
+            <!-- Logo a la izquierda -->
+            <div class="footer-logo">
+                <img src="img/Logo.png" alt="Logo PijamasInfinite">
+            </div>
+
+            <!-- Línea vertical -->
+            <div class="footer-divider"></div>
+
+
+
+
+            <!-- Información: correo y ubicación (al lado derecho de la línea) -->
+            <div class="footer-info poppins-regular">
+                <div class="tamicono">
+                    <img src="img/email.png" alt="">
+                    <p><a href="mailto:marina.infinite.pijamas24@gmail.com"
+                        style="color: #333;">marina.infinite.pijamas24@gmail.com</a>
+                    </p>
+                </div>
+
+                <div class="tamicono poppins-regular">
+                    <img src="img/ubicacion.png" alt="">
+                    <p>Visítanos en Chascomús, PBA.</p>
+                </div>
+
+
+
+            </div>
+
+
+        </div>
+
+        <div class="copyright mali-regular">
+            <p>&copy; 2025 PijamasInfinite. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
